@@ -1,20 +1,10 @@
 {
   "cleanUrls": true,
   "redirects": [
-    {
-      "source": "/pages/about",
-      "destination": "/about",
-      "permanent": true
-    },
-    {
-      "source": "/pages/portfolio",
-      "destination": "/portfolio",
-      "permanent": true
-    },
-    {
-      "source": "/pages/blog",
-      "destination": "/blog",
-      "permanent": true
-    }
+    { "source": "/", "destination": "https://paceadx.com/mohammad-owais/", "permanent": true },
+    { "source": "/about", "destination": "https://paceadx.com/mohammad-owais/", "permanent": true },
+    { "source": "/pages/about", "destination": "https://paceadx.com/mohammad-owais/", "permanent": true },
+    { "source": "/pages/portfolio", "destination": "/portfolio", "permanent": true },
+    { "source": "/pages/blog", "destination": "/blog", "permanent": true }
   ]
 }
